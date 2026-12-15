@@ -8,3 +8,6 @@ https://maroz26.github.io/Deenverse/
 
 ### Login Page
 ![Deenverse Login](docs/Screenshots/deenverse_login_page.png)
+
+## Dashboard 
+![Dashboard](docs/Screenshots/deenverse_dashboard.png)
