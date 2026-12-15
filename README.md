@@ -7,4 +7,4 @@ https://maroz26.github.io/Deenverse/
 ## 📸 Application Preview
 
 ### Login Page
-![Deenverse Login](docs/screenshots/deenverse_login_page.png)
+![Deenverse Login](docs/Screenshots/deenverse_login_page.png)
