@@ -1156,5 +1156,854 @@ window.questionBankParts.push(...[
       "jawabanBenar": 1,
       "penjelasan": "Rasulullah ﷺ melarang seseorang kencing di dalam lubang (di tanah). Para ulama dan ahli hadis menjelaskan bahwa lubang-lubang di tanah sering kali menjadi tempat tinggal atau sarang hewan (seperti ular atau serangga) serta tempat bermukimnya makhluk lain (seperti jin) (Tetapi hadits ini dinilai dha'if oleh banyak ulama), sehingga dikhawatirkan dapat membahayakan diri sendiri atau menyakiti sesama makhluk."
     }
+  }, {
+    "index": 307,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Easy",
+      "xp": 50,
+      "soal": "Hukum menunaikan ibadah haji bagi seorang muslim yang telah memenuhi syarat istitha'ah (mampu) adalah...",
+      "opsi": [
+        "Sunnah Muakkadah",
+        "Fardhu 'Ain",
+        "Fardhu Kifayah",
+        "Mubah"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Ibadah haji hukumnya fardhu 'ain (wajib bagi setiap individu muslim yang memenuhi syarat mampu secara fisik, finansial, dan keamanan) sekali seumur hidup. Adapun pelaksanaan haji yang kedua dan seterusnya hukumnya sunnah."
+    }
+  },
+  {
+    "index": 308,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Easy",
+      "xp": 50,
+      "soal": "Rukun haji yang paling utama dan tidak dapat digantikan dengan dam (denda), sehingga apabila ditinggalkan maka hajinya tidak sah, adalah...",
+      "opsi": [
+        "Mabit di Muzdalifah",
+        "Melempar Jumrah Aqabah",
+        "Wukuf di Padang Arafah",
+        "Tawaf Wada'"
+      ],
+      "jawabanBenar": 2,
+      "penjelasan": "Rasulullah ﷺ bersabda, 'Al-Hajju Arafah' (Haji itu adalah wukuf di Arafah). Wukuf merupakan rukun terpenting yang tidak dapat digantikan dengan dam apabila terlewat."
+    }
+  },
+  {
+    "index": 309,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Easy",
+      "xp": 50,
+      "soal": "Pelaksanaan wukuf di Padang Arafah dilaksanakan pada tanggal...",
+      "opsi": [
+        "8 Dzulhijjah",
+        "9 Dzulhijjah",
+        "10 Dzulhijjah",
+        "11 Dzulhijjah"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Wukuf di Padang Arafah dilaksanakan pada tanggal 9 Dzulhijjah, dimulai sejak tergelincirnya matahari (waktu Dzuhur) hingga terbit fajar pada tanggal 10 Dzulhijjah."
+    }
+  },
+  {
+    "index": 310,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Easy",
+      "xp": 50,
+      "soal": "Ibadah mengelilingi Ka'bah sebanyak tujuh kali putaran dengan posisi Ka'bah berada di sebelah kiri disebut...",
+      "opsi": [
+        "Sa'i",
+        "Tahallul",
+        "Tawaf",
+        "Wukuf"
+      ],
+      "jawabanBenar": 2,
+      "penjelasan": "Tawaf adalah ritual mengelilingi Ka'bah sebanyak tujuh putaran berlawanan arah jarum jam (posisi Ka'bah di sebelah kiri) yang dimulai dan diakhiri sejajar dengan Hajar Aswad."
+    }
+  },
+  {
+    "index": 311,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Easy",
+      "xp": 50,
+      "soal": "Ibadah berjalan kaki (dan berlari-lari kecil pada lintasan tertentu) bolak-balik sebanyak tujuh kali antara Bukit Shafa dan Bukit Marwah disebut...",
+      "opsi": [
+        "Sa'i",
+        "Raml",
+        "Mabit",
+        "Tawaf"
+      ],
+      "jawabanBenar": 0,
+      "penjelasan": "Sa'i adalah berjalan bolak-balik antara Bukit Shafa dan Bukit Marwah sebanyak tujuh kali perjalanan (dari Shafa ke Marwah dihitung satu kali, dan dari Marwah ke Shafa dihitung satu kali)."
+    }
+  },
+  {
+    "index": 312,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Easy",
+      "xp": 50,
+      "soal": "Keadaan seseorang yang telah berniat untuk memulai ibadah haji atau umrah dengan mengenakan pakaian tertentu dan menjauhi larangan-larangan tertentu disebut...",
+      "opsi": [
+        "Tahallul",
+        "Ihram",
+        "Miqat",
+        "Dam"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Ihram adalah niat memasuki ibadah haji atau umrah yang ditandai dengan berpakaian ihram di miqat serta berlakunya larangan-larangan ihram."
+    }
+  },
+  {
+    "index": 313,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Easy",
+      "xp": 50,
+      "soal": "Perbuatan mencukur atau menggunting rambut sebagai tanda dibolehkannya kembali hal-hal yang sebelumnya dilarang selama ihram disebut...",
+      "opsi": [
+        "Talbiyah",
+        "Idhthiba'",
+        "Tahallul",
+        "Istilam"
+      ],
+      "jawabanBenar": 2,
+      "penjelasan": "Tahallul secara bahasa berarti menjadi halal/boleh. Dalam fikih haji dan umrah, tahallul ditandai dengan mencukur gundul (halq) atau memendekkan rambut (taqshir) minimal tiga helai."
+    }
+  },
+  {
+    "index": 314,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Easy",
+      "xp": 50,
+      "soal": "Berikut ini yang merupakan rukun umrah secara berurutan adalah...",
+      "opsi": [
+        "Ihram, Wukuf, Tawaf, Sa'i, Tahallul",
+        "Ihram, Tawaf, Sa'i, Tahallul, Tertib",
+        "Miqat, Tawaf, Mabit, Sa'i, Tahallul",
+        "Ihram, Sa'i, Tawaf, Wukuf, Tertib"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Rukun umrah ada lima dan wajib dilakukan secara berurutan (tertib), yaitu: (1) Ihram (niat), (2) Tawaf, (3) Sa'i, (4) Tahallul (mencukur rambut), dan (5) Tertib. Dalam umrah tidak ada wukuf."
+    }
+  },
+  {
+    "index": 315,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Easy",
+      "xp": 50,
+      "soal": "Pakaian ihram bagi laki-laki terdiri dari dua helai kain putih yang tidak berjahit, yaitu...",
+      "opsi": [
+        "Izar (kain sarung) dan Rida' (kain selendang)",
+        "Jubah dan Sorban",
+        "Gamis dan Kopyah",
+        "Sirwal (celana) dan Rida'"
+      ],
+      "jawabanBenar": 0,
+      "penjelasan": "Laki-laki yang berihram wajib mengenakan dua helai kain tak berjahit (tidak bertangkup): izar untuk menutup bagian bawah tubuh (pusar hingga lutut) dan rida' untuk menutup bagian atas tubuh."
+    }
+  },
+  {
+    "index": 316,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Easy",
+      "xp": 50,
+      "soal": "Ibadah umrah sering disebut sebagai 'Haji Kecil' (Al-Hajjul Ashghar). Berbeda dengan ibadah haji yang waktunya ditentukan pada bulan-bulan tertentu, ibadah umrah dapat dilaksanakan pada...",
+      "opsi": [
+        "Bulan Ramadhan saja",
+        "Bulan Dzulhijjah saja",
+        "Sepanjang tahun (kapan saja)",
+        "Bulan Syawal dan Dzulqa'dah saja"
+      ],
+      "jawabanBenar": 2,
+      "penjelasan": "Miqat zamani (batas waktu) untuk melaksanakan ibadah umrah adalah sepanjang tahun (kapan saja), kecuali dimakruhkan oleh sebagian ulama pada hari Arafah dan hari-hari Tasyrik bagi jamaah yang sedang berhaji."
+    }
+  },
+  {
+    "index": 317,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Easy",
+      "xp": 50,
+      "soal": "Mengucapkan bacaan 'Labbaikallahumma labbaik, labbaika laa syariika laka labbaik...' saat berihram dikenal dengan istilah...",
+      "opsi": [
+        "Tahlil",
+        "Talbiyah",
+        "Tahmid",
+        "Takbir"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Bacaan tersebut dinamakan Talbiyah, yang merupakan syiar utama dalam ibadah haji dan umrah sebagai wujud pemenuhan panggilan Allah ﷻ."
+    }
+  },
+  {
+    "index": 318,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Easy",
+      "xp": 50,
+      "soal": "Dalam pelaksanaan ibadah Sa'i, perjalanan dimulai dari Bukit Shafa dan diakhiri di Bukit...",
+      "opsi": [
+        "Shafa (kembali ke titik awal)",
+        "Arafah",
+        "Marwah",
+        "Muzdalifah"
+      ],
+      "jawabanBenar": 2,
+      "penjelasan": "Perjalanan Sa'i sebanyak 7 kali dimulai dari Bukit Shafa (hitungan ganjil: 1, 3, 5, 7 menuju Marwah) sehingga putaran ke-7 berakhir tepat di Bukit Marwah."
+    }
+  },
+  {
+    "index": 319,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Easy",
+      "xp": 50,
+      "soal": "Sudut Ka'bah yang menjadi titik awal sekaligus titik akhir dalam setiap putaran Tawaf adalah sudut tempat terletaknya...",
+      "opsi": [
+        "Rukun Yamani",
+        "Hajar Aswad",
+        "Maqam Ibrahim",
+        "Multazam"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Setiap putaran tawaf wajib dimulai dari garis sejajar dengan sudut Hajar Aswad dan berakhir kembali di garis sejajar Hajar Aswad tersebut."
+    }
+  },
+  {
+    "index": 320,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Medium",
+      "xp": 100,
+      "soal": "Pelaksanaan ibadah haji dengan cara mendahulukan umrah di bulan-bulan haji, kemudian bertahallul, lalu berihram kembali untuk melaksanakan haji pada tahun yang sama disebut haji...",
+      "opsi": [
+        "Ifrad",
+        "Qiran",
+        "Tamattu'",
+        "Mabrur"
+      ],
+      "jawabanBenar": 2,
+      "penjelasan": "Haji Tamattu' (bersenang-senang) adalah mengerjakan umrah terlebih dahulu pada bulan-bulan haji, lalu bertahallul sehingga bebas dari larangan ihram hingga tiba waktu berihram untuk haji pada tanggal 8 Dzulhijjah."
+    }
+  },
+  {
+    "index": 321,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Medium",
+      "xp": 100,
+      "soal": "Pelaksanaan ibadah haji dengan cara menggabungkan niat haji dan umrah secara bersamaan dalam satu kali ihram disebut haji...",
+      "opsi": [
+        "Tamattu'",
+        "Ifrad",
+        "Qiran",
+        "Badal"
+      ],
+      "jawabanBenar": 2,
+      "penjelasan": "Haji Qiran adalah menggabungkan niat haji dan umrah sekaligus dalam satu ihram, sehingga amalan tawaf dan sa'inya sudah mencakup keduanya. Pelakunya wajib membayar dam."
+    }
+  },
+  {
+    "index": 322,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Medium",
+      "xp": 100,
+      "soal": "Pelaksanaan ibadah haji dengan cara mengerjakan haji terlebih dahulu pada bulan-bulan haji, kemudian setelah selesai barulah berihram untuk melaksanakan umrah disebut haji...",
+      "opsi": [
+        "Ifrad",
+        "Tamattu'",
+        "Qiran",
+        "Wada'"
+      ],
+      "jawabanBenar": 0,
+      "penjelasan": "Haji Ifrad adalah menyendirikan pelaksanaan haji terlebih dahulu sampai selesai seluruh rangkaiannya, baru kemudian berihram untuk umrah. Pelaku Haji Ifrad tidak dikenakan kewajiban dam."
+    }
+  },
+  {
+    "index": 323,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Medium",
+      "xp": 100,
+      "soal": "Batas tempat yang telah ditetapkan bagi jamaah haji dan umrah untuk memulai niat berihram disebut...",
+      "opsi": [
+        "Miqat Zamani",
+        "Miqat Makani",
+        "Multazam",
+        "Hijir Ismail"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Miqat Makani adalah batas geografis/tempat yang ditentukan syariat bagi jamaah untuk memulai niat ihram sebelum memasuki Tanah Haram Makkah."
+    }
+  },
+  {
+    "index": 324,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Medium",
+      "xp": 100,
+      "soal": "Miqat Makani bagi jamaah haji dan umrah yang datang dari arah Madinah (seperti gelombang pertama jamaah Indonesia yang mendarat di Madinah) adalah...",
+      "opsi": [
+        "Yalamlam",
+        "Qarnul Manazil",
+        "Dzulhulaifah (Bir Ali)",
+        "Juhfah"
+      ],
+      "jawabanBenar": 2,
+      "penjelasan": "Dzulhulaifah atau yang populer dikenal sebagai Bir Ali (Abyar Ali) terletak sekitar 11 km dari Masjid Nabawi dan merupakan miqat makani bagi penduduk Madinah serta jamaah yang datang dari arah Madinah."
+    }
+  },
+  {
+    "index": 325,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Medium",
+      "xp": 100,
+      "soal": "Miqat Makani bagi jamaah haji dan umrah yang datang dari arah Yaman maupun jamaah Indonesia yang langsung terbang menuju Jeddah adalah...",
+      "opsi": [
+        "Yalamlam",
+        "Dzatu Irq",
+        "Bir Ali",
+        "Tan'im"
+      ],
+      "jawabanBenar": 0,
+      "penjelasan": "Yalamlam adalah miqat makani bagi jamaah yang datang dari arah Yaman dan wilayah Asia Tenggara (termasuk Indonesia) yang melintasi jalur udara/laut sejajar dengan Yalamlam."
+    }
+  },
+  {
+    "index": 326,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Medium",
+      "xp": 100,
+      "soal": "Berikut ini yang merupakan bulan-bulan haji (Asyhurul Hajj) sebagaimana dimaksud dalam firman Allah 'Al-Hajju asyhurun ma'lumaat' adalah...",
+      "opsi": [
+        "Ramadhan, Syawal, dan Dzulqa'dah",
+        "Syawal, Dzulqa'dah, dan 10 hari pertama Dzulhijjah",
+        "Rajab, Sya'ban, dan Ramadhan",
+        "Muharram, Safar, dan Rabiul Awal"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Menurut Mazhab Syafi'i, bulan-bulan haji (Miqat Zamani untuk haji) dimulai sejak masuknya bulan Syawal, bulan Dzulqa'dah, hingga terbit fajar tanggal 10 Dzulhijjah."
+    }
+  },
+  {
+    "index": 327,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Medium",
+      "xp": 100,
+      "soal": "Perbedaan mendasar antara Rukun Haji dan Wajib Haji terletak pada konsekuensi hukumnya apabila ditinggalkan, yaitu...",
+      "opsi": [
+        "Rukun haji dapat diganti dengan dam, sedangkan wajib haji tidak dapat diganti dengan dam",
+        "Rukun haji yang ditinggalkan menyebabkan haji tidak sah, sedangkan wajib haji yang ditinggalkan tetap sah hajinya namun wajib membayar dam",
+        "Rukun haji hanya berlaku bagi laki-laki, sedangkan wajib haji berlaku bagi perempuan",
+        "Tidak ada perbedaan hukum antara rukun haji dan wajib haji"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Jika salah satu rukun haji tertinggal, maka hajinya tidak sah dan tidak bisa ditambal dengan dam. Sebaliknya, jika wajib haji tertinggal, hajinya tetap sah tetapi pelakunya berdosa (jika sengaja) dan wajib membayar dam."
+    }
+  },
+  {
+    "index": 328,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Medium",
+      "xp": 100,
+      "soal": "Bermalam (Mabit) di Muzdalifah pada malam tanggal 10 Dzulhijjah setelah bertolak dari Arafah termasuk ke dalam kategori...",
+      "opsi": [
+        "Rukun Haji",
+        "Wajib Haji",
+        "Sunnah Haji",
+        "Syarat Sah Haji"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Mabit di Muzdalifah (berada di Muzdalifah melewati tengah malam tanggal 10 Dzulhijjah meski sebentar menurut Mazhab Syafi'i) hukumnya adalah Wajib Haji. Jika ditinggalkan tanpa uzur syar'i, wajib membayar dam."
+    }
+  },
+  {
+    "index": 329,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Medium",
+      "xp": 100,
+      "soal": "Pada tanggal 10 Dzulhijjah (Hari Nahr), jamaah haji yang tiba di Mina hanya melempar satu jumrah saja sebanyak tujuh kali lemparan, yaitu...",
+      "opsi": [
+        "Jumrah Ula",
+        "Jumrah Wustha",
+        "Jumrah Aqabah",
+        "Jumrah Kubra dan Sughra sekaligus"
+      ],
+      "jawabanBenar": 2,
+      "penjelasan": "Pada tanggal 10 Dzulhijjah, jamaah haji hanya melempar Jumrah Aqabah (Jumrah Kubra) sebanyak 7 butir kerikil. Pelemparan ketiga jumrah baru dilakukan pada hari-hari Tasyrik (11, 12, dan 13 Dzulhijjah)."
+    }
+  },
+  {
+    "index": 330,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Medium",
+      "xp": 100,
+      "soal": "Hari tanggal 11, 12, dan 13 Dzulhijjah ketika jamaah haji bermalam di Mina dan melempar ketiga jumrah disebut dengan hari...",
+      "opsi": [
+        "Tarwiyah",
+        "Arafah",
+        "Tasyrik",
+        "Nahr"
+      ],
+      "jawabanBenar": 2,
+      "penjelasan": "Tanggal 11, 12, dan 13 Dzulhijjah disebut Hari Tasyrik. Pada hari-hari ini umat Islam juga diharamkan untuk berpuasa."
+    }
+  },
+  {
+    "index": 331,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Medium",
+      "xp": 100,
+      "soal": "Tawaf yang termasuk ke dalam rukun haji dan wajib dilaksanakan oleh setiap jamaah haji setelah wukuf di Arafah adalah...",
+      "opsi": [
+        "Tawaf Qudum",
+        "Tawaf Ifadhah",
+        "Tawaf Wada'",
+        "Tawaf Sunnah"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Tawaf Ifadhah (disebut juga Tawaf Ziyarah) adalah tawaf yang menjadi rukun haji. Waktu pelaksanaannya dimulai setelah tengah malam tanggal 10 Dzulhijjah."
+    }
+  },
+  {
+    "index": 332,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Medium",
+      "xp": 100,
+      "soal": "Tawaf perpisahan yang wajib dilakukan oleh jamaah haji ketika hendak meninggalkan Kota Makkah menuju tanah air adalah...",
+      "opsi": [
+        "Tawaf Qudum",
+        "Tawaf Ifadhah",
+        "Tawaf Wada'",
+        "Tawaf Nadzar"
+      ],
+      "jawabanBenar": 2,
+      "penjelasan": "Tawaf Wada' (tawaf perpisahan) hukumnya wajib bagi jamaah haji yang hendak meninggalkan Makkah menurut mayoritas ulama (Hanafiyah, Syafi'iyah, dan Hanabilah)."
+    }
+  },
+  {
+    "index": 333,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Medium",
+      "xp": 100,
+      "soal": "Tanggal 8 Dzulhijjah, hari di mana jamaah haji bersiap-siap menuju Mina untuk bermalam sebelum berangkat ke Arafah keesokan harinya, dikenal dalam istilah fikih haji sebagai hari...",
+      "opsi": [
+        "Tarwiyah",
+        "Nahr",
+        "Tasyrik",
+        "Fathu Makkah"
+      ],
+      "jawabanBenar": 0,
+      "penjelasan": "Tanggal 8 Dzulhijjah dinamakan Hari Tarwiyah (hari perbekalan air), karena dahulu jamaah haji mengisi perbekalan air di Makkah sebelum berangkat menuju Mina dan Arafah."
+    }
+  },
+  {
+    "index": 334,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Medium",
+      "xp": 100,
+      "soal": "Di antara larangan khusus yang hanya berlaku bagi jamaah laki-laki selama dalam keadaan ihram adalah...",
+      "opsi": [
+        "Memakai pakaian berjahit/bertangkup dan menutup kepala",
+        "Memakai cadar (niqab) dan sarung tangan",
+        "Memotong kuku dan mencabut rambut",
+        "Memakai wewangian pada badan atau pakaian"
+      ],
+      "jawabanBenar": 0,
+      "penjelasan": "Laki-laki yang berihram dilarang memakai pakaian berjahit/membentuk lekuk tubuh (seperti baju, celana, sepatu tertutup) dan dilarang menutup kepala. Sebaliknya, perempuan dilarang menutup wajah (cadar) dan memakai sarung tangan."
+    }
+  },
+  {
+    "index": 335,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Hard",
+      "xp": 150,
+      "soal": "Jamaah haji yang melaksanakan haji Tamattu' atau Qiran diwajibkan membayar dam (hadyu). Apabila jamaah tersebut tidak mampu menyembelih seekor kambing, maka penggantinya menurut QS. Al-Baqarah ayat 196 adalah...",
+      "opsi": [
+        "Memberi makan 60 orang miskin",
+        "Berpuasa 3 hari pada masa haji dan 7 hari setelah pulang ke tanah air (total 10 hari)",
+        "Berpuasa 2 bulan berturut-turut",
+        "Membayar fidyah berupa 1 sha' kurma"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Berdasarkan QS. Al-Baqarah: 196, jamaah haji Tamattu' atau Qiran yang tidak mendapatkan hadyu (kambing) wajib menggantinya dengan berpuasa 3 hari di masa haji dan 7 hari setelah kembali ke kampung halaman (genap 10 hari)."
+    }
+  },
+  {
+    "index": 336,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Hard",
+      "xp": 150,
+      "soal": "Tahallul Awal dalam ibadah haji telah tercapai apabila jamaah haji telah melaksanakan minimal dua dari tiga amalan berikut, yaitu...",
+      "opsi": [
+        "Wukuf di Arafah, Mabit di Muzdalifah, dan Mabit di Mina",
+        "Melempar Jumrah Aqabah, Mencukur rambut (Halq/Taqshir), dan Tawaf Ifadhah (beserta Sa'i)",
+        "Tawaf Qudum, Sa'i, dan Tawaf Wada'",
+        "Ihram dari Miqat, Wukuf di Arafah, dan Melempar Jumrah Ula"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Menurut Mazhab Syafi'i, Tahallul Awal terwujud apabila jamaah telah melakukan dua dari tiga amalan pada hari Nahr: (1) Melempar Jumrah Aqabah, (2) Mencukur/memendekkan rambut, dan (3) Tawaf Ifadhah (disertai Sa'i jika belum). Jika ketiganya selesai, tercapailah Tahallul Tsani."
+    }
+  },
+  {
+    "index": 337,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Hard",
+      "xp": 150,
+      "soal": "Apabila jamaah haji telah melaksanakan Tahallul Awal namun belum melaksanakan Tahallul Tsani, maka semua larangan ihram telah gugur baginya kecuali satu hal, yaitu...",
+      "opsi": [
+        "Memakai pakaian berjahit dan wewangian",
+        "Memotong kuku dan mencukur rambut",
+        "Melakukan hubungan suami istri (jima') dan akad nikah",
+        "Menutup kepala bagi laki-laki dan menutup wajah bagi perempuan"
+      ],
+      "jawabanBenar": 2,
+      "penjelasan": "Setelah Tahallul Awal, jamaah boleh memakai pakaian biasa, wewangian, memotong kuku, dan menutup kepala, namun tetap haram melakukan hubungan suami istri (jima') serta melangsungkan akad nikah hingga tuntas Tahallul Tsani."
+    }
+  },
+  {
+    "index": 338,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Hard",
+      "xp": 150,
+      "soal": "Jamaah haji yang memilih meninggalkan Mina lebih awal pada tanggal 12 Dzulhijjah sebelum terbenam matahari (setelah melempar tiga jumrah pada tanggal 11 dan 12 Dzulhijjah) disebut melakukan...",
+      "opsi": [
+        "Nafar Awal",
+        "Nafar Tsani",
+        "Tahallul Awal",
+        "Badal Ramyi"
+      ],
+      "jawabanBenar": 0,
+      "penjelasan": "Nafar Awal adalah keberangkatan meninggalkan Mina lebih awal pada tanggal 12 Dzulhijjah sebelum matahari terbenam. Sedangkan jamaah yang bertahan hingga tanggal 13 Dzulhijjah disebut melakukan Nafar Tsani."
+    }
+  },
+  {
+    "index": 339,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Hard",
+      "xp": 150,
+      "soal": "Apabila seorang jamaah berniat melakukan Nafar Awal pada tanggal 12 Dzulhijjah, namun hingga matahari terbenam ia belum sempat keluar dari batas wilayah Mina karena suatu halangan, maka hukumnya menurut mayoritas ulama adalah...",
+      "opsi": [
+        "Tetap boleh keluar kapan saja di malam hari tanpa konsekuensi",
+        "Wajib tetap bermalam (mabit) di Mina pada malam 13 Dzulhijjah dan melempar tiga jumrah pada tanggal 13 Dzulhijjah (Nafar Tsani)",
+        "Hajinya batal dan wajib mengulang tahun depan",
+        "Wajib membayar dam seekor unta"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Syarat sah Nafar Awal adalah keluar dari batas Mina sebelum matahari terbenam tanggal 12 Dzulhijjah. Jika matahari sudah terbenam dan ia masih berada di Mina (bukan karena macet saat sudah bergerak pulang), ia wajib melanjutkan Nafar Tsani pada tanggal 13 Dzulhijjah."
+    }
+  },
+  {
+    "index": 340,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Hard",
+      "xp": 150,
+      "soal": "Jika seseorang dalam keadaan ihram melanggar larangan seperti mencukur rambut, memotong kuku, atau memakai wewangian karena lupa atau terpaksa, jenis dam yang wajib ditunaikannya adalah Dam Takhyir wa Taqdir, yang artinya...",
+      "opsi": [
+        "Wajib menyembelih kambing tanpa ada pilihan lain",
+        "Boleh memilih antara menyembelih seekor kambing, berpuasa 3 hari, atau bersedekah 3 sha' makanan kepada 6 orang miskin",
+        "Wajib berpuasa 10 hari atau memberi makan 60 fakir miskin",
+        "Wajib menyembelih unta yang sebanding dengan hewan buruan"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Dam Takhyir wa Taqdir memberikan kebebasan memilih (takhyir) dengan kadar yang telah ditentukan (taqdir) sesuai QS. Al-Baqarah: 196, yaitu: menyembelih 1 ekor kambing, berpuasa 3 hari, atau memberi makan 6 orang miskin (masing-masing setengah sha')."
+    }
+  },
+  {
+    "index": 341,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Hard",
+      "xp": 150,
+      "soal": "Seseorang yang telah berihram untuk haji atau umrah, namun di tengah perjalanan terhalang oleh musuh, sakit parah, atau bencana sehingga tidak dapat melanjutkan ibadah ke Makkah, dalam fikih disebut mengalami...",
+      "opsi": [
+        "Fawat",
+        "Ihshar",
+        "Tamattu'",
+        "Ifrad"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Ihshar adalah kondisi terkepung atau terhalangnya seseorang yang sedang berihram untuk menyelesaikan manasik haji atau umrah. Ia dapat bertahallul di tempatnya dengan menyembelih hadyu (dam) dan mencukur rambut (QS. Al-Baqarah: 196)."
+    }
+  },
+  {
+    "index": 342,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Hard",
+      "xp": 150,
+      "soal": "Dalam pelaksanaan Tawaf Qudum atau Tawaf Umrah (tawaf yang diikuti Sa'i), jamaah laki-laki disunnahkan melakukan Idhthiba', yaitu...",
+      "opsi": [
+        "Berlari-lari kecil pada tiga putaran pertama tawaf",
+        "Membuka bahu kanan dengan meletakkan pertengahan kain rida' di bawah ketiak kanan dan ujungnya di atas bahu kiri",
+        "Mencium Hajar Aswad pada setiap putaran tawaf",
+        "Shalat sunnah dua rakaat di belakang Maqam Ibrahim"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Idhthiba' adalah sunnah bagi laki-laki pada tawaf yang diikuti dengan sa'i, yakni menampakkan bahu kanan dan menyampirkan kedua ujung kain rida' di atas bahu kiri. Setelah selesai tawaf (sebelum shalat sunnah tawaf), bahu kanan wajib ditutup kembali."
+    }
+  },
+  {
+    "index": 343,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Hard",
+      "xp": 150,
+      "soal": "Berlari-lari kecil dengan langkah pendek dan cepat yang disunnahkan bagi jamaah laki-laki pada tiga putaran pertama Tawaf Qudum atau Tawaf Umrah disebut...",
+      "opsi": [
+        "Idhthiba'",
+        "Raml",
+        "Istilam",
+        "Harwalah"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Raml adalah berlari-lari kecil pada tiga putaran pertama tawaf yang diikuti sa'i (Tawaf Qudum atau Tawaf Umrah), sedangkan empat putaran sisanya dilakukan dengan berjalan biasa."
+    }
+  },
+  {
+    "index": 344,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Hard",
+      "xp": 150,
+      "soal": "Berikut ini adalah syarat sahnya pelaksanaan Tawaf mengelilingi Ka'bah, KECUALI...",
+      "opsi": [
+        "Suci dari hadas kecil dan hadas besar serta najis",
+        "Menutup aurat selama tawaf berlangsung",
+        "Memulai dan mengakhiri putaran sejajar dengan Hajar Aswad dengan posisi Ka'bah di sebelah kiri",
+        "Dilaksanakan dalam keadaan berpuasa sunnah"
+      ],
+      "jawabanBenar": 3,
+      "penjelasan": "Berpuasa bukanlah syarat sah tawaf. Syarat sah tawaf meliputi suci dari hadas dan najis, menutup aurat, berada di luar bangunan Ka'bah (termasuk di luar Hijir Ismail), posisi Ka'bah di sebelah kiri, dimulai dari Hajar Aswad, dan genap 7 putaran."
+    }
+  },
+  {
+    "index": 345,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Hard",
+      "xp": 150,
+      "soal": "Jika seorang jamaah ragu-ragu tentang jumlah putaran tawaf yang telah dilakukannya, misalnya ragu apakah sudah 5 atau 6 putaran, maka kaidah fikih yang harus diterapkan adalah...",
+      "opsi": [
+        "Mengambil bilangan yang paling besar (6 putaran)",
+        "Mengambil bilangan yang paling kecil dan meyakinkan (5 putaran), lalu menyempurnakan sisanya",
+        "Membatalkan tawaf dan mengulangnya dari awal",
+        "Melanjutkan saja hingga 7 putaran menurut perkiraan lalu membayar dam"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Berdasarkan kaidah fikih 'Al-yaqinu la yuzalu bisy-syakk' (keyakinan tidak dapat dihilangkan oleh keraguan), jamaah wajib mengambil bilangan yang paling sedikit dan pasti (yakni 5), lalu menambah 2 putaran lagi agar genap 7."
+    }
+  },
+  {
+    "index": 346,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Hard",
+      "xp": 150,
+      "soal": "Salah satu syarat sah pelaksanaan ibadah Sa'i antara Bukit Shafa dan Bukit Marwah adalah...",
+      "opsi": [
+        "Harus dalam keadaan suci dari hadas besar dan kecil sebagaimana tawaf",
+        "Dilakukan setelah melaksanakan tawaf yang sah (baik Tawaf Qudum maupun Tawaf Ifadhah)",
+        "Dimulai dari Bukit Marwah dan diakhiri di Bukit Shafa",
+        "Boleh dilakukan sebelum berihram dari miqat"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Sa'i tidak sah apabila dilakukan sebelum tawaf. Sa'i harus didahului oleh tawaf yang sah (Tawaf Ifadhah atau Tawaf Qudum pada haji, dan Tawaf Umrah pada umrah). Berbeda dengan tawaf, suci dari hadas hukumnya sunnah (bukan syarat sah) saat sa'i."
+    }
+  },
+  {
+    "index": 347,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Super Hard",
+      "xp": 250,
+      "soal": "Apabila seorang jamaah yang telah berihram haji terlambat tiba di Padang Arafah sehingga waktu wukuf telah habis (terbit fajar pada tanggal 10 Dzulhijjah), maka ia mengalami Fawatul Hajj. Menurut Mazhab Syafi'i, konsekuensi hukum yang wajib ia lakukan adalah...",
+      "opsi": [
+        "Hajinya tetap sah asalkan ia langsung mabit di Mina dan membayar dam kambing",
+        "Hajinya luput (tidak sah sebagai haji), ia wajib bertahallul dengan mengerjakan amalan umrah, wajib mengqadha hajinya di tahun berikutnya, serta membayar dam",
+        "Ia harus langsung melepas pakaian ihram di tempat dan pulang tanpa melakukan amalan apa pun",
+        "Ia wajib menunggu di Makkah selama satu tahun penuh tanpa melepas kain ihram hingga musim haji berikutnya"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Dalam fikih Syafi'i, barang siapa tertinggal wukuf di Arafah hingga terbit fajar 10 Dzulhijjah maka hajinya luput (fawat). Ia wajib melepaskan status ihram hajinya dengan melakukan amalan umrah (tawaf, sa'i, tahallul), wajib mengqadha haji di tahun berikutnya, serta membayar dam seekor kambing."
+    }
+  },
+  {
+    "index": 348,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Super Hard",
+      "xp": 250,
+      "soal": "Apabila seorang jamaah haji melakukan hubungan suami istri (jima') secara sengaja setelah berihram dan SEBELUM tercapainya Tahallul Awal, maka bagaimana status ibadah hajinya menurut jumhur ulama?",
+      "opsi": [
+        "Hajinya batal dan ia tidak boleh melanjutkan rangkaian manasik haji yang tersisa",
+        "Hajinya tetap sah dan cukup membayar dam seekor kambing",
+        "Hajinya rusak (fasid), namun ia tetap wajib meneruskan seluruh rangkaian manasik haji hingga selesai, wajib mengqadhanya di tahun berikutnya, serta membayar dam seekor unta (badanah)",
+        "Hajinya berubah status menjadi ibadah umrah sunnah dan tidak perlu diqadha"
+      ],
+      "jawabanBenar": 2,
+      "penjelasan": "Jima' sebelum Tahallul Awal adalah satu-satunya pelanggaran ihram yang merusak keabsahan haji (fasid). Meski rusak, pelakunya tetap wajib menyempurnakan seluruh manasik haji hingga selesai, wajib mengqadha haji pada tahun depan, dan wajib membayar dam kaffarah berupa seekor unta (badanah)."
+    }
+  },
+  {
+    "index": 349,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Super Hard",
+      "xp": 250,
+      "soal": "Berbeda dengan sebelum Tahallul Awal, apabila seorang jamaah melakukan hubungan suami istri (jima') SETELAH Tahallul Awal namun SEBELUM Tahallul Tsani, maka konsekuensi hukumnya menurut Mazhab Syafi'i adalah...",
+      "opsi": [
+        "Hajinya tetap rusak dan wajib diqadha pada tahun berikutnya",
+        "Hajinya tidak rusak dan tidak wajib qadha, namun ia berdosa dan wajib membayar dam seekor kambing",
+        "Tidak ada konsekuensi apa pun karena semua larangan ihram telah gugur pada Tahallul Awal",
+        "Wajib membayar dam seekor unta dan berpuasa dua bulan berturut-turut"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Jima' yang terjadi di antara Tahallul Awal dan Tahallul Tsani tidak merusak ibadah haji dan tidak mewajibkan qadha, karena rukun-rukun utama sebelum tahallul telah dilewati. Namun perbuatan tersebut tetap haram/berdosa dan pelakunya dikenakan dam seekor kambing."
+    }
+  },
+  {
+    "index": 350,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Super Hard",
+      "xp": 250,
+      "soal": "Penduduk asli Kota Makkah maupun pendatang yang sudah bermukim di Makkah, apabila hendak berihram untuk ibadah Haji, maka Miqat Makani mereka adalah dari rumah/tempat tinggal mereka di Makkah. Namun, apabila mereka hendak berihram untuk ibadah Umrah, maka Miqat Makani mereka adalah...",
+      "opsi": [
+        "Tetap dari rumah mereka di Makkah",
+        "Harus keluar ke tanah halal terdekat di luar batas Tanah Haram, seperti Tan'im atau Ji'ranah",
+        "Harus pergi ke Bir Ali di Madinah",
+        "Dari Masjidil Haram tepat di depan Ka'bah"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Menurut kesepakatan ulama (berdasarkan hadits perintah Nabi ﷺ kepada Abdurrahman bin Abu Bakar untuk mengantar Aisyah berihram umrah dari Tan'im), siapa pun yang berada di dalam Tanah Haram Makkah dan hendak berihram umrah wajib keluar ke Tanah Halal terdekat seperti Tan'im, Ji'ranah, atau Hudaibiyah."
+    }
+  },
+  {
+    "index": 351,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Super Hard",
+      "xp": 250,
+      "soal": "Batas waktu sahnya pelaksanaan Wukuf di Padang Arafah adalah sejak tergelincirnya matahari (waktu Dzuhur) pada tanggal 9 Dzulhijjah hingga...",
+      "opsi": [
+        "Terbenamnya matahari pada tanggal 9 Dzulhijjah",
+        "Tengah malam tanggal 10 Dzulhijjah",
+        "Terbitnya fajar shadiq (waktu Subuh) pada tanggal 10 Dzulhijjah",
+        "Terbitnya matahari pada tanggal 10 Dzulhijjah"
+      ],
+      "jawabanBenar": 2,
+      "penjelasan": "Menurut jumhur ulama (Syafi'iyah, Hanafiyah, dan Hanabilah), rentang waktu wukuf di Arafah berlangsung mulai waktu Dzuhur tanggal 9 Dzulhijjah hingga terbitnya fajar shadiq (masuk waktu Subuh) tanggal 10 Dzulhijjah. Berada di Arafah walau sesaat dalam rentang waktu tersebut sudah sah wukufnya."
+    }
+  },
+  {
+    "index": 352,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Super Hard",
+      "xp": 250,
+      "soal": "Pada hari-hari Tasyrik (11, 12, dan 13 Dzulhijjah), jamaah haji wajib melempar ketiga jumrah secara tertib. Urutan pelemparan yang sah menurut syariat adalah...",
+      "opsi": [
+        "Jumrah Aqabah, lalu Jumrah Wustha, lalu Jumrah Ula",
+        "Jumrah Ula, lalu Jumrah Wustha, lalu Jumrah Aqabah",
+        "Jumrah Wustha, lalu Jumrah Ula, lalu Jumrah Aqabah",
+        "Bebas dimulai dari jumrah mana saja yang paling dekat dengan tenda jamaah"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Tertib dalam melempar jumrah pada hari Tasyrik merupakan syarat sah pelemparan menurut jumhur ulama, yaitu dimulai dari Jumrah Ula (Sughra/terdekat dengan Masjid Khaif), kemudian Jumrah Wustha (tengah), dan terakhir Jumrah Aqabah (Kubra)."
+    }
+  },
+  {
+    "index": 353,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Super Hard",
+      "xp": 250,
+      "soal": "Seorang jamaah haji melemparkan tujuh buah kerikil sekaligus dalam satu kali ayunan tangan ke arah lubang Jumrah Aqabah. Menurut kesepakatan ulama fikih (jumhur), lemparan tersebut terhitung sebanyak...",
+      "opsi": [
+        "Tujuh lemparan (sah seluruhnya)",
+        "Satu lemparan saja, sehingga ia wajib melempar enam kerikil lagi secara terpisah",
+        "Tidak sah sama sekali (nol lemparan) dan hajinya batal",
+        "Tiga lemparan sesuai jumlah jumrah yang ada di Mina"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Syarat sah melempar jumrah adalah melemparkan batu kerikil satu per satu secara berurutan (7 kali ayunan lemparan). Jika 7 kerikil dilemparkan sekaligus dalam satu ayunan, maka hanya dihitung 1 lemparan."
+    }
+  },
+  {
+    "index": 354,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Super Hard",
+      "xp": 250,
+      "soal": "Wanita yang sedang mengalami haid atau nifas pada saat jadwal kepulangan rombongan haji tiba dan belum sempat melaksanakan Tawaf Wada', maka hukum Tawaf Wada' baginya adalah...",
+      "opsi": [
+        "Wajib menunggu hingga suci meskipun ketinggalan pesawat pulang",
+        "Gugur kewajibannya (tidak wajib Tawaf Wada') dan tidak dikenakan dam apa pun",
+        "Gugur kewajibannya namun wajib membayar dam seekor kambing",
+        "Boleh diwakilkan kepada suaminya atau ketua regu"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Berdasarkan hadits Ibnu Abbas r.a. dalam Shahih Bukhari dan Muslim, Rasulullah ﷺ memberikan keringanan (rukhshah) bagi wanita yang sedang haid atau nifas untuk meninggalkan Tawaf Wada' tanpa kewajiban membayar dam sedikit pun."
+    }
+  },
+  {
+    "index": 355,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Super Hard",
+      "xp": 250,
+      "soal": "Apabila seorang jamaah haji wanita mengalami haid sebelum melaksanakan Tawaf Ifadhah (rukun haji), sementara rombongan pesawatnya harus segera pulang ke tanah air dan tidak mungkin menunggu hingga ia suci, maka dalam kajian fikih kontemporer (seperti fatwa Ibnu Taimiyah dan Ibnul Qayyim yang dirujuk pada kondisi darurat), solusi hukum yang dapat diambil adalah...",
+      "opsi": [
+        "Meninggalkan Tawaf Ifadhah dan langsung pulang karena hukumnya gugur seperti Tawaf Wada'",
+        "Mewakilkan Tawaf Ifadhah kepada suaminya atau mahramnya",
+        "Melakukan mandi, memakai pembalut dengan rapat agar darah tidak menetes mengotori masjid, lalu melaksanakan Tawaf Ifadhah karena kondisi darurat",
+        "Membayar dam seekor unta sebagai pengganti rukun Tawaf Ifadhah"
+      ],
+      "jawabanBenar": 2,
+      "penjelasan": "Tawaf Ifadhah adalah rukun haji yang tidak dapat gugur maupun diwakilkan. Jika jamaah wanita tidak memungkinkan menunda kepulangan hingga suci (seperti aturan jadwal penerbangan kloter), pendapat Ibnu Taimiyah dan Ibnul Qayyim membolehkan ia tetap melaksanakan Tawaf Ifadhah dengan syarat membersihkan diri serta memakai pembalut rapat agar tidak mengotori Masjidil Haram."
+    }
+  },
+  {
+    "index": 356,
+    "question": {
+      "kategori": "Fiqih",
+      "tingkat": "Super Hard",
+      "xp": 250,
+      "soal": "Kapan waktu berakhirnya bacaan Talbiyah bagi seseorang yang melaksanakan ibadah Umrah menurut mayoritas ulama?",
+      "opsi": [
+        "Ketika mulai melangkah masuk ke dalam Kota Makkah",
+        "Ketika hendak memulai Tawaf (saat menyentuh atau berisyarat ke Hajar Aswad pada putaran pertama)",
+        "Setelah selesai melaksanakan shalat sunnah dua rakaat di belakang Maqam Ibrahim",
+        "Setelah selesai mencukur rambut (tahallul) di Bukit Marwah"
+      ],
+      "jawabanBenar": 1,
+      "penjelasan": "Pada ibadah Umrah, bacaan Talbiyah dihentikan tepat saat jamaah memulai putaran pertama Tawaf (ketika istilam/berisyarat ke Hajar Aswad). Sedangkan pada ibadah Haji, Talbiyah terus dibaca hingga jamaah mulai melempar Jumrah Aqabah pada tanggal 10 Dzulhijjah."
+    }
   }
 ]);
